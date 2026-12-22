@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thumbdesk</title><meta name="description" content="Privacy policy and terms of use for Thumbdesk, which shows real thumbnails in File Explorer."><link rel="icon" href="icon.png"><style>
+:root { --bg:#f5f8fb; --card:#ffffff; --ink:#14202b; --muted:#5a6b7a; --line:#dfe7ee; --accent:#1f5fc4; }
+@media (prefers-color-scheme: dark) { :root { --bg:#12171d; --card:#1b222a; --ink:#e9eff5; --muted:#9caebd; --line:#2c3641; --accent:#6fb6ff; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font: 16px/1.65 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display:flex; align-items:center; gap:14px; margin-bottom:36px; } header img { width:44px; height:44px; }
+header a { color:var(--ink); text-decoration:none; font-weight:600; font-size:18px; } nav { margin-left:auto; display:flex; gap:20px; }
+nav a { color:var(--muted); font-size:15px; font-weight:400; } nav a:hover, nav a[aria-current] { color:var(--accent); }
+h1 { font: 600 34px/1.2 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; margin:0 0 6px; letter-spacing:-0.01em; }
+.updated { color:var(--muted); margin:0 0 28px; font-size:14px; } .lead { font-size:18px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:36px 40px; margin-bottom:16px; }
+h2 { font-size:19px; margin:30px 0 8px; } h2:first-child { margin-top:0; } ul { padding-left:22px; } li { margin:4px 0; }
+a { color:var(--accent); } a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:4px; }
+.cards { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.cards a { display:block; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; color:var(--ink); text-decoration:none; } .cards a:hover { border-color:var(--accent); }
+.cards span { display:block; color:var(--muted); font-size:14px; margin-top:4px; } footer { color:var(--muted); font-size:13px; margin-top:36px; }
+@media (max-width: 560px) { main { padding:32px 16px 56px; } article { padding:24px 20px; } .cards { grid-template-columns:1fr; } nav { gap:14px; } }
+</style></head>
+<body><main>
+<header><img src="icon.png" alt=""><a href="./">Thumbdesk</a><nav><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav></header>
+<h1>Thumbdesk</h1><p class="lead updated">Real pictures in File Explorer for design, embroidery, 3D and Publisher files.</p>
+<div class="cards"><a href="privacy/"><strong>Privacy policy</strong><span>Thumbdesk collects nothing. Your files stay on your PC.</span></a>
+<a href="terms/"><strong>Terms of use</strong><span>The short, plain rules for using Thumbdesk.</span></a></div>
+<footer>Thumbdesk is made by PaperKite. Product names belong to their owners and only describe the files Thumbdesk can show.</footer>
+</main></body></html>
